@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1600" viewBox="0 0 1120 1600" role="img" aria-labelledby="gw-title gw-desc"><title id="gw-title">Macula Gateway 请求处理与过滤器全景</title><desc id="gw-desc">请求先经 WebFilter 的本地端点或 API Key 认证，再进入 Spring Security 的 Token 认证与入口授权；路由匹配后进入按 order 合并排序的 GlobalFilter 与路由 GatewayFilter 链。图中列出灰度、Body 缓存、接口签名、加解密、HMAC、内部 JWT，再由框架完成负载均衡与 HTTP 或 WebSocket 转发。响应由装饰器按需加密，并在有效链路上下文中添加 Trace ID。</desc><defs><marker id="gw-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#3974ae"/></marker></defs><rect width="1120" height="1600" rx="18" fill="#fff"/><g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" fill="#273f57">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1600" viewBox="0 0 1120 1600" role="img" aria-labelledby="gw-title gw-desc"><title id="gw-title">Macula Gateway 请求处理与过滤器全景</title><desc id="gw-desc">请求先经外层 WebFilter，再进入 Spring Security 完成用户认证、入口授权或应用凭据分流；路由匹配后进入按 order 合并排序的 GlobalFilter 与路由 GatewayFilter 链。图中列出灰度、Body 缓存、接口签名、加解密、敏感接口 MFA、应用凭据校验、内部 JWT，再由框架完成负载均衡与 HTTP 或 WebSocket 转发。响应由装饰器按需加密，并在有效链路上下文中添加 Trace ID。</desc><defs><marker id="gw-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#3974ae"/></marker></defs><rect width="1120" height="1600" rx="18" fill="#fff"/><g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" fill="#273f57">
 <text x="28" y="40" font-size="23.7" font-weight="650" fill="#273f57">Gateway：请求 → 过滤链 → 下游 → 响应</text>
 <text x="28" y="71" font-size="17.78" font-weight="400" fill="#52677d">两层过滤链分别排序；MIN = Integer.MIN_VALUE，MAX = Integer.MAX_VALUE</text>
 <rect x="24" y="94" width="1072" height="272" rx="11" fill="#f2f7fd" stroke="#bfd2e6"/>
-<text x="44" y="129" font-size="21.33" font-weight="650" fill="#273f57">① WebFlux 外层 WebFilter：先处理本地端点，再识别 API Key</text>
+<text x="44" y="129" font-size="21.33" font-weight="650" fill="#273f57">① WebFlux 外层 WebFilter：处理本地端点及可选 BFF 入口边界</text>
 <rect x="44" y="148" width="332" height="93" rx="11" fill="#fff" stroke="#bfd2e6"/>
 <text x="56" y="175" font-size="17" font-weight="650" fill="#273f57">NimbusJwkSetEndpointFilter</text>
 <text x="56" y="203" font-size="17.78" font-weight="400" fill="#1465b5">MIN + 100</text>
@@ -10,20 +10,20 @@
 <rect x="400" y="148" width="332" height="93" rx="11" fill="#fff" stroke="#bfd2e6"/>
 <text x="412" y="175" font-size="17" font-weight="650" fill="#273f57">RmOpaqueTokenEndpointFilter</text>
 <text x="412" y="203" font-size="17.78" font-weight="400" fill="#1465b5">MIN + 200</text>
-<text x="412" y="227" font-size="17" font-weight="400" fill="#273f57">移除缓存；按自身规则校验 HMAC</text>
+<text x="412" y="227" font-size="17" font-weight="400" fill="#273f57">移除缓存；校验专用 API Key</text>
 <rect x="756" y="148" width="332" height="93" rx="11" fill="#fff" stroke="#bfd2e6"/>
 <text x="768" y="175" font-size="17" font-weight="650" fill="#273f57">ProtectUrlsEndpointFilter</text>
 <text x="768" y="203" font-size="17.78" font-weight="400" fill="#1465b5">MIN + 300</text>
 <text x="768" y="227" font-size="17" font-weight="400" fill="#273f57">保护路径清单 / SM2 公钥</text>
 <text x="44" y="267" font-size="17.78" font-weight="400" fill="#52677d">上述端点匹配即就地响应，不进入后面的路由过滤链。</text>
 <rect x="44" y="282" width="1032" height="61" rx="11" fill="#fff" stroke="#bfd2e6"/>
-<text x="60" y="307" font-size="17.78" font-weight="650" fill="#273f57">ApiKeyAuthenticationFilter · MIN + 400</text>
-<text x="60" y="332" font-size="17.78" font-weight="400" fill="#273f57">识别 Bearer sk-… → System Redis → 建立应用身份上下文，移除原 Authorization</text>
+<text x="60" y="307" font-size="17.78" font-weight="650" fill="#273f57">启用 BFF 时检查公开入口、会话边界与 CSRF</text>
+<text x="60" y="332" font-size="17.78" font-weight="400" fill="#273f57">普通请求继续进入 Spring Security，BFF 会话由网关换票并管理</text>
 <path d="M560 366V392" stroke="#3974ae" stroke-width="2" marker-end="url(#gw-arrow)"/>
 <rect x="24" y="396" width="1072" height="181" rx="11" fill="#f2f7fd" stroke="#bfd2e6"/>
 <text x="44" y="432" font-size="21.33" font-weight="650" fill="#273f57">② Spring Security：SecurityWebFilterChain + ResourceServerAuthorizationManager</text>
 <rect x="44" y="450" width="332" height="104" rx="11" fill="#fff" stroke="#bfd2e6"/>
-<text x="58" y="480" font-size="17.78" font-weight="650" fill="#273f57">Token</text>
+<text x="58" y="480" font-size="17.78" font-weight="650" fill="#273f57">Bearer / SPA BFF</text>
 <text x="58" y="510" font-size="17.78" font-weight="400" fill="#273f57">IAM introspection / 认证缓存</text>
 <text x="58" y="536" font-size="17.78" font-weight="400" fill="#273f57">角色与菜单 / URL 规则</text>
 <rect x="400" y="450" width="332" height="104" rx="11" fill="#fff" stroke="#bfd2e6"/>
@@ -32,8 +32,8 @@
 <text x="414" y="536" font-size="17.78" font-weight="400" fill="#273f57">KongApiGlobalFilter 才做验签</text>
 <rect x="756" y="450" width="332" height="104" rx="11" fill="#fff" stroke="#bfd2e6"/>
 <text x="770" y="480" font-size="17.78" font-weight="650" fill="#273f57">API Key</text>
-<text x="770" y="510" font-size="17.78" font-weight="400" fill="#273f57">复用前面已建立的上下文</text>
-<text x="770" y="536" font-size="17.78" font-weight="400" fill="#273f57">按应用身份进入系统调用分支</text>
+<text x="770" y="510" font-size="17.78" font-weight="400" fill="#273f57">仅识别凭据并分流</text>
+<text x="770" y="536" font-size="17.78" font-weight="400" fill="#273f57">由路由过滤器实际校验</text>
 <path d="M560 577V603" stroke="#3974ae" stroke-width="2" marker-end="url(#gw-arrow)"/>
 <rect x="24" y="607" width="1072" height="68" rx="11" fill="#eef3f8" stroke="#bfd2e6"/>
 <text x="44" y="636" font-size="21.33" font-weight="650" fill="#273f57">③ 匹配 Route → FilteringWebHandler</text>
@@ -58,9 +58,9 @@
 <text x="158" y="966" font-size="17.78" font-weight="650" fill="#273f57">CryptoGlobalFilter</text>
 <text x="590" y="966" font-size="17.78" font-weight="400" fill="#273f57">解密请求，并安装响应加密装饰器</text>
 <rect x="44" y="993" width="1032" height="49" rx="11" fill="#fff" stroke="#bfd2e6"/>
-<text x="60" y="1024" font-size="17.78" font-weight="650" fill="#247455">200</text>
-<text x="158" y="1024" font-size="17.78" font-weight="650" fill="#273f57">KongApiGlobalFilter</text>
-<text x="590" y="1024" font-size="17.78" font-weight="400" fill="#273f57">HMAC 应用验签 / Date / 允许 URL</text>
+<text x="60" y="1024" font-size="17.78" font-weight="650" fill="#247455">190 / 200</text>
+<text x="158" y="1024" font-size="17.78" font-weight="650" fill="#273f57">ApiKeyGlobalFilter / KongApiGlobalFilter</text>
+<text x="590" y="1024" font-size="17.78" font-weight="400" fill="#273f57">API Key / HMAC 凭据与应用授权</text>
 <rect x="44" y="1051" width="1032" height="49" rx="11" fill="#fff" stroke="#bfd2e6"/>
 <text x="60" y="1082" font-size="17.78" font-weight="650" fill="#247455">1000</text>
 <text x="158" y="1082" font-size="17.78" font-weight="650" fill="#273f57">AddJwtGlobalFilter</text>
@@ -69,7 +69,7 @@
 <text x="60" y="1140" font-size="17.78" font-weight="650" fill="#247455">MAX</text>
 <text x="158" y="1140" font-size="17.78" font-weight="650" fill="#273f57">TraceIdGlobalFilter</text>
 <text x="590" y="1140" font-size="17.78" font-weight="400" fill="#273f57">注册成功回调；有效 Span 时补 x-traceId</text>
-<text x="44" y="1200" font-size="17.78" font-weight="400" fill="#52677d">框架与路由过滤器会穿插其中；不是只有上表这些过滤器。</text>
+<text x="44" y="1200" font-size="17.78" font-weight="400" fill="#52677d">-4 SensitiveMfaGlobalFilter 处理 IAM 补验，完成后才继续路由。</text>
 <text x="44" y="1231" font-size="17.78" font-weight="400" fill="#273f57">例如 StripPrefix / RewritePath、URL 构造、负载均衡、HTTP / WebSocket 路由。</text>
 <text x="44" y="1270" font-size="17.78" font-weight="400" fill="#52677d">Trace 回调与响应加密发生在响应侧，不能把表中数字当成响应完成顺序。</text>
 <path d="M560 1306V1331" stroke="#3974ae" stroke-width="2" marker-end="url(#gw-arrow)"/>

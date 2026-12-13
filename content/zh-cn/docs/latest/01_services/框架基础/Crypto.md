@@ -7,7 +7,7 @@ source_paths: ["macula-boot-starters/macula-boot-starter-crypto/README.md"]
 source_branch: "main"
 source_commit: "3fbd28dc74d683055d27b81929971c0e45047878"
 manual_content: true
-source_refs: [{"repository": "https://github.com/macula-projects/macula-boot", "branch": "main", "commit": "250bb889cb452d2d4182fab61602bab634cdf75b", "paths": ["macula-boot-starters/macula-boot-starter-crypto/README.md", "macula-boot-starters/macula-boot-starter-crypto/pom.xml", "macula-boot-starters/macula-boot-starter-crypto/src/main/java/dev/macula/boot/starter/crypto/cli/ConfigCryptoCli.java", "macula-boot-starters/macula-boot-starter-crypto/src/main/java/dev/macula/boot/starter/crypto/config/CryptoPostProcessor.java", "macula-boot-starters/macula-boot-starter-crypto/src/main/java/dev/macula/boot/starter/crypto/utils/ConfigCryptoUtil.java"]}]
+source_refs: [{"repository": "https://github.com/macula-projects/macula-boot", "branch": "main", "commit": "250bb889cb452d2d4182fab61602bab634cdf75b", "paths": ["macula-boot-starters/macula-boot-starter-crypto/README.md", "macula-boot-starters/macula-boot-starter-crypto/pom.xml", "macula-boot-starters/macula-boot-starter-crypto/src/main/java/dev/macula/boot/starter/crypto/cli/ConfigCryptoCli.java", "macula-boot-starters/macula-boot-starter-crypto/src/main/java/dev/macula/boot/starter/crypto/config/CryptoPostProcessor.java", "macula-boot-starters/macula-boot-starter-crypto/src/main/java/dev/macula/boot/starter/crypto/utils/ConfigCryptoUtil.java"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "main", "commit": "dee061283c4bda7fa2050c84711fe150c16e2316", "paths": ["macula-boot-starters/macula-boot-starter-crypto/README.md", "macula-boot-starters/macula-boot-starter-crypto/src/main/java/dev/macula/boot/starter/crypto/config/CryptoPostProcessor.java"]}]
 ---
 
 ## 概览
@@ -70,11 +70,17 @@ java -jar application.jar --macula.crypto.key="${CONFIG_DECRYPTION_KEY}"
 
 ### 配置文件加密
 
-配置文件加密只支持AES（AES/ECB/PKCS5Padding）方式加密，密钥只能通过命令行的方式设置
+配置文件使用 AES（AES/ECB/PKCS5Padding）。可通过启动参数、JVM 系统属性或 `MACULA_CRYPTO_KEY` 环境变量提供密钥，长度为 16、24 或 32 个 UTF-8 字节。
 
 启动时通过上方命令行参数提供 `macula.crypto.key`，不要将解密密钥与密文一起写入配置文件。
 
 配置文件的密文属性需要以 `mpw:` 开头，见集中配置中的 `test.encrypt`。
+
+#### Nacos 配置与刷新
+
+进入 Spring Environment 的 Nacos 配置与本地文件共用 `mpw:`。配置读取时解密并保留原有属性源优先级，Nacos 配置中心仍保存密文。应用需先完成 Nacos Config 接入。
+
+Spring Cloud 发布标准环境变更事件后，Crypto Starter 会重新包装已替换的配置源。后续读取和重新绑定可取得新值，删除配置时按原优先级回退。普通单例上的 `@Value` 不会自动重新注入，动态更新依赖 `@RefreshScope` 或原有配置重新绑定机制。通过 `@NacosValue` 或其他私有缓存读取、未进入 Spring Environment 的配置不在处理范围内。密钥在启动时提供。
 
 ### 独立配置加解密工具
 

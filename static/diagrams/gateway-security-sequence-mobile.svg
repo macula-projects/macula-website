@@ -19,7 +19,7 @@
 <text x="24" y="500" font-size="14" font-weight="400" text-anchor="start">按需校验签名、解密</text>
 <rect x="10" y="541" width="320" height="92" rx="7" fill="#f1f8f4" stroke="#d5e2ef"/>
 <text x="24" y="566" font-size="15" font-weight="600" text-anchor="start">6. 条件 / 阶段</text>
-<text x="24" y="588" font-size="14" font-weight="400" text-anchor="start">HMAC 在 Kong 过滤器实际验签；失败即拒绝</text>
+<text x="24" y="588" font-size="14" font-weight="400" text-anchor="start">路由中校验 API Key / HMAC 凭据</text>
 <text x="24" y="609" font-size="14" font-weight="400" text-anchor="start">，不进入下游</text>
 <rect x="10" y="650" width="320" height="71" rx="7" fill="#f2f7fd" stroke="#d5e2ef"/>
 <text x="24" y="675" font-size="15" font-weight="600" text-anchor="start">7. 网关路由过滤链</text>

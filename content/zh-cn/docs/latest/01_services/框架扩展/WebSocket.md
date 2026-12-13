@@ -7,6 +7,7 @@ source_paths: ["macula-boot-starters/macula-boot-starter-websocket/README.md"]
 source_branch: "main"
 source_commit: "3fbd28dc74d683055d27b81929971c0e45047878"
 manual_content: true
+source_refs: [{"repository": "https://github.com/macula-projects/macula-boot", "branch": "main", "commit": "dee061283c4bda7fa2050c84711fe150c16e2316", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/ResourceServerAuthorizationManager.java"]}]
 ---
 
 ## 概览
@@ -59,10 +60,6 @@ spring:
                 - Path=/websocket/**
               filters:
                 - StripPrefix=1
-macula:
-  gateway:
-    security:
-      only-auth-urls: [/websocket/**]
 ```
 
 ### 关键配置
@@ -71,7 +68,8 @@ macula:
 | --- | --- |
 | `macula.websocket.*` | 配置在 WebSocket 服务中，声明端点、消息前缀与心跳。 |
 | `spring.cloud.gateway.server.webflux.routes` | 配置在网关中，将 WebSocket 请求路由到服务。 |
-| `macula.gateway.security.only-auth-urls` | 网关对相应 WebSocket 路径执行仅认证策略。 |
+
+在 System 为 WebSocket 握手的网关入口路径配置 GET 方法的 URL 角色规则，例如 `application-gateway:GET:/websocket/**`。浏览器的 Gateway SPA BFF 会话用于 HTTP API，WebSocket 使用自身的认证入口。见 [Gateway URL 角色规则](/docs/latest/01_services/微服务/gateway/#token-的角色菜单与-url-权限)。
 
 #### websocket服务模块配置
 
@@ -467,8 +465,12 @@ Page({
     },
 
     connect() {
-        this.stompClient.webSocketFactory= function () {
-            return new WebSocket("wss://localhost:8000/websocket/websocket?access_token=NjYzMjY4NWUtMjg1Zi00YzY0LWI0OWMtOTc2YjRmZDVhYWIxIyNhZG1pbiMjZTRkYTRhMzItNTkyYi00NmYwLWFlMWQtNzg0MzEwZTg4NDIz");
+        const token = this.data.token.trim();
+        if (!token) return;
+        this.stompClient.webSocketFactory = () => {
+            return new WebSocket(
+                "wss://localhost:8000/websocket/websocket?access_token=" + encodeURIComponent(token)
+            );
         };
         if (!this.stompClient.connected) {
             this.stompClient.activate(); 

@@ -24,7 +24,7 @@
 <rect x="457.0" y="414" width="204.0" height="49" rx="7" fill="#f2f7fd" stroke="#d5e2ef"/>
 <text x="466.0" y="432" font-size="14" font-weight="400" text-anchor="start">5. 按需校验签名、解密</text>
 <rect x="28" y="488" width="844" height="52" rx="7" fill="#f1f8f4" stroke="#d5e2ef"/>
-<text x="42" y="509" font-size="14" font-weight="400" text-anchor="start">6. HMAC 在 Kong 过滤器实际验签；失败即拒绝，不进入下游</text>
+<text x="42" y="509" font-size="14" font-weight="400" text-anchor="start">6. 路由中校验 API Key / HMAC 凭据和应用接口权限</text>
 <rect x="457.0" y="554" width="204.0" height="49" rx="7" fill="#f2f7fd" stroke="#d5e2ef"/>
 <text x="466.0" y="572" font-size="14" font-weight="400" text-anchor="start">7. 可信身份转换为 JWT</text>
 <path d="M559.0 673H777.0" stroke="#3174b9" stroke-width="1.6" marker-end="url(#arrow)"/>
