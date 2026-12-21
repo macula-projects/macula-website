@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="866" viewBox="0 0 900 866" role="img" aria-labelledby="title desc">
+<title id="title">SPA BFF 登录与业务请求</title>
+<desc id="desc">浏览器向 Gateway 发起登录。IAM 授权后经浏览器回调，Gateway 验证 state 并以 PKCE 换票，保存会话到 Redis。SPA 以 Cookie 读取会话和调用 API，写操作同时提交 CSRF。Gateway 向下游转发内部 JWT。</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#2a6ca3"/></marker></defs>
+<rect width="900" height="866" rx="10" fill="white"/>
+<g fill="#263d52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+<text x="24" y="33" text-anchor="start" font-size="20" font-weight="650">SPA BFF 登录与业务请求</text>
+<text x="24" y="61" text-anchor="start" font-size="15" font-weight="400">SPA 与 Gateway 使用同一个公开 Origin</text>
+<path d="M113 119V814" stroke="#c7d7e5" stroke-dasharray="4 5"/>
+<rect x="19" y="82" width="188" height="37" rx="8" fill="#eff5fc" stroke="#c7d7e5"/>
+<text x="113" y="106" text-anchor="middle" font-size="16" font-weight="650">浏览器 / SPA</text>
+<path d="M337 119V814" stroke="#c7d7e5" stroke-dasharray="4 5"/>
+<rect x="243" y="82" width="188" height="37" rx="8" fill="#eff5fc" stroke="#c7d7e5"/>
+<text x="337" y="106" text-anchor="middle" font-size="16" font-weight="650">Gateway BFF</text>
+<path d="M563 119V814" stroke="#c7d7e5" stroke-dasharray="4 5"/>
+<rect x="469" y="82" width="188" height="37" rx="8" fill="#eff5fc" stroke="#c7d7e5"/>
+<text x="563" y="106" text-anchor="middle" font-size="16" font-weight="650">IAM</text>
+<path d="M787 119V814" stroke="#c7d7e5" stroke-dasharray="4 5"/>
+<rect x="693" y="82" width="188" height="37" rx="8" fill="#eff5fc" stroke="#c7d7e5"/>
+<text x="787" y="106" text-anchor="middle" font-size="16" font-weight="650">下游服务</text>
+<rect x="24" y="130" width="852" height="29" rx="8" fill="#eff5fc" stroke="#c7d7e5"/>
+<text x="37" y="150" text-anchor="start" font-size="15" font-weight="650">登录与建立会话</text>
+<text x="225" y="181" text-anchor="middle" font-size="15" font-weight="400">GET /bff/login</text>
+<path d="M113 190H337" fill="none" stroke="#2a6ca3" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="225" y="221" text-anchor="middle" font-size="15" font-weight="400">跳转到 IAM 授权页</text>
+<path d="M337 230H113" fill="none" stroke="#2a6ca3" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="338" y="261" text-anchor="middle" font-size="15" font-weight="400">访问 IAM 并登录（PKCE 授权请求）</text>
+<path d="M113 270H563" fill="none" stroke="#2a6ca3" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="338" y="301" text-anchor="middle" font-size="15" font-weight="400">IAM 重定向浏览器，带回 code 与 state</text>
+<path d="M563 310H113" fill="none" stroke="#2a6ca3" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="225" y="341" text-anchor="middle" font-size="15" font-weight="400">访问网关回调</text>
+<path d="M113 350H337" fill="none" stroke="#2a6ca3" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="248" y="363" width="178" height="35" rx="8" fill="#eaf4ef" stroke="#c7d7e5"/>
+<text x="337" y="385" text-anchor="middle" font-size="14" font-weight="400">校验 state 和登录 Cookie</text>
+<text x="450" y="417" text-anchor="middle" font-size="15" font-weight="400">授权码 + PKCE verifier</text>
+<path d="M337 426H563" fill="none" stroke="#2a6ca3" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="450" y="456" text-anchor="middle" font-size="15" font-weight="400">返回 OAuth Token</text>
+<path d="M563 465H337" fill="none" stroke="#2a6ca3" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="248" y="478" width="178" height="35" rx="8" fill="#eaf4ef" stroke="#c7d7e5"/>
+<text x="337" y="500" text-anchor="middle" font-size="14" font-weight="400">写入 Redis 会话</text>
+<text x="225" y="535" text-anchor="middle" font-size="15" font-weight="400">设置 HttpOnly Cookie，跳回 /</text>
+<path d="M337 544H113" fill="none" stroke="#2a6ca3" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="24" y="560" width="852" height="29" rx="8" fill="#eff5fc" stroke="#c7d7e5"/>
+<text x="37" y="580" text-anchor="start" font-size="15" font-weight="650">读取会话与调用 API</text>
+<text x="225" y="605" text-anchor="middle" font-size="15" font-weight="400">GET /bff/session + Cookie</text>
+<path d="M113 614H337" fill="none" stroke="#2a6ca3" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="225" y="645" text-anchor="middle" font-size="15" font-weight="400">返回用户与 CSRF</text>
+<path d="M337 654H113" fill="none" stroke="#2a6ca3" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="225" y="685" text-anchor="middle" font-size="15" font-weight="400">业务请求 + Cookie</text>
+<path d="M113 694H337" fill="none" stroke="#2a6ca3" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="225" y="717" text-anchor="middle" font-size="14" font-weight="400">写请求另带 X-BFF-CSRF</text>
+<text x="562" y="741" text-anchor="middle" font-size="15" font-weight="400">完成认证与授权，转发内部 JWT</text>
+<path d="M337 750H787" fill="none" stroke="#2a6ca3" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="562" y="773" text-anchor="middle" font-size="15" font-weight="400">返回业务响应</text>
+<path d="M787 782H337" fill="none" stroke="#2a6ca3" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="225" y="805" text-anchor="middle" font-size="15" font-weight="400">返回给 SPA</text>
+<path d="M337 814H113" fill="none" stroke="#2a6ca3" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="24" y="844" text-anchor="start" font-size="14" font-weight="400">会话失效返回 401，CSRF 校验失败返回 403。</text>
+</g>
+</svg>
