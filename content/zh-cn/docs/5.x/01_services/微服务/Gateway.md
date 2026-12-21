@@ -7,9 +7,9 @@ manual_content: true
 
 source_repository: "https://github.com/macula-projects/macula-boot"
 source_branch: "5.x"
-source_commit: "73fe857ab8a08455c49701557de563d752386bbb"
+source_commit: "585decc5a475d0a6c81ac0dcdc4d430e7389e684"
 source_paths: ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/pom.xml", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffAutoConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSecurityConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionEndpoints.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffRouteBoundaryFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/RedisBffSessionRepository.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/ProtectUrlsEndpointFilter.java", "macula-boot-examples/macula-example-gateway/src/main/resources/static/crypto-demo/request.js", "macula-boot-examples/macula-example-gateway/src/main/resources/static/crypto-demo/crypto-client.js"]
-source_refs: [{"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "de40118a4d1519a7ac3d47373064a89dc5229a63", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/pom.xml", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayAutoConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/JwtConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/AddJwtGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/BodyGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/CryptoGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/RmOpaqueTokenEndpointFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/CachingReactiveOpaqueTokenIntrospector.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/ResourceServerConfiguration.java"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "73fe857ab8a08455c49701557de563d752386bbb", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/pom.xml", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffAutoConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSecurityConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionEndpoints.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffRouteBoundaryFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/RedisBffSessionRepository.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/ProtectUrlsEndpointFilter.java", "macula-boot-examples/macula-example-gateway/src/main/resources/static/crypto-demo/request.js", "macula-boot-examples/macula-example-gateway/src/main/resources/static/crypto-demo/crypto-client.js"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "73fe857ab8a08455c49701557de563d752386bbb", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/JwtConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/AddJwtGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/NimbusJwkSetEndpointFilter.java", "macula-boot-starters/macula-boot-starter-security/src/main/java/dev/macula/boot/starter/security/config/ResourceServerConfiguration.java", "macula-boot-examples/macula-example-gateway/src/main/resources/jwk/jose.jks"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "a402f24c53a126e96851f825ecc6aa7ba48fc304", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/pom.xml", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffAutoConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffRequestBoundaryFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionEndpoints.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionAuthenticationConverter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionService.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffOAuth2LoginHandlers.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffRouteBoundaryFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/RedisBffSessionRepository.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/jwt/SigningKeyProvider.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/jwt/KeyStoreSigningKeyProvider.java"]}]
+source_refs: [{"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "de40118a4d1519a7ac3d47373064a89dc5229a63", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/pom.xml", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayAutoConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/JwtConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/AddJwtGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/BodyGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/CryptoGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/RmOpaqueTokenEndpointFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/CachingReactiveOpaqueTokenIntrospector.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/ResourceServerConfiguration.java"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "73fe857ab8a08455c49701557de563d752386bbb", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/pom.xml", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffAutoConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSecurityConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionEndpoints.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffRouteBoundaryFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/RedisBffSessionRepository.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/ProtectUrlsEndpointFilter.java", "macula-boot-examples/macula-example-gateway/src/main/resources/static/crypto-demo/request.js", "macula-boot-examples/macula-example-gateway/src/main/resources/static/crypto-demo/crypto-client.js"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "73fe857ab8a08455c49701557de563d752386bbb", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/GatewayProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/config/JwtConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/AddJwtGlobalFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/filter/NimbusJwkSetEndpointFilter.java", "macula-boot-starters/macula-boot-starter-security/src/main/java/dev/macula/boot/starter/security/config/ResourceServerConfiguration.java", "macula-boot-examples/macula-example-gateway/src/main/resources/jwk/jose.jks"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "a402f24c53a126e96851f825ecc6aa7ba48fc304", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/pom.xml", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffAutoConfiguration.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffRequestBoundaryFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionEndpoints.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionAuthenticationConverter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionService.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffOAuth2LoginHandlers.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffRouteBoundaryFilter.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/RedisBffSessionRepository.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/jwt/SigningKeyProvider.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/security/jwt/KeyStoreSigningKeyProvider.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffClientRegistration.java"]}, {"repository": "https://github.com/macula-projects/macula-boot", "branch": "5.x", "commit": "585decc5a475d0a6c81ac0dcdc4d430e7389e684", "paths": ["macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/README.md", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffProperties.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffOAuth2LoginHandlers.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/BffSessionService.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/main/java/dev/macula/boot/starter/cloud/gateway/bff/RedisBffSessionRepository.java", "macula-boot-starters/macula-boot-starter-cloud/macula-boot-starter-cloud-gateway/src/test/java/dev/macula/boot/starter/cloud/gateway/bff/BffGatewayIT.java"]}]
 ---
 
 ## 概览
@@ -44,6 +44,12 @@ spring:
   cloud:
     gateway:
       routes:
+        - id: business-api
+          uri: lb://business-service
+          predicates:
+            - Path=/api/**
+          filters:
+            - StripPrefix=1
         - id: system-api
           uri: lb://system-service
           predicates:
@@ -196,7 +202,9 @@ spring:
 
 ### SPA BFF application.yml
 
-在基础网关配置上合并其中一种入口配置。普通浏览器在 IAM 登记标准 Web（`WEB_SERVER + BROWSER`）机密客户端，启用授权码与 PKCE S256，客户端认证使用 `client_secret_basic`。需要会话续期时同时启用 `refresh_token` 并确认 IAM 为该客户端签发 Refresh Token。
+在基础网关配置上合并其中一种入口配置。普通浏览器在 IAM 登记标准 Web（`WEB_SERVER + BROWSER`）机密客户端，启用授权码，默认使用 PKCE S256。客户端认证使用 `client_secret_basic`。需要会话续期时同时启用 `refresh_token` 并确认 IAM 为该客户端签发 Refresh Token。
+
+> 当前 5.x 分支支持按客户端设置 `pkce-enabled`。旧版网关固定使用 PKCE S256，接入不支持 PKCE 的 OAuth 服务前，先升级到包含该开关的版本。
 
 **单入口**
 
@@ -211,6 +219,7 @@ macula:
       oauth:
         client-id: orders-web
         client-secret: ${BFF_CLIENT_SECRET}
+        pkce-enabled: true  # 默认开启，仅对不支持 PKCE 的旧 OAuth 服务设为 false
         authorization-uri: https://iam.example.com/oauth2/authorize
         token-uri: https://iam.example.com/oauth2/token
         scopes: [profile]
@@ -231,6 +240,7 @@ macula:
           oauth:
             client-id: admin-web
             client-secret: ${BFF_ADMIN_CLIENT_SECRET}
+            pkce-enabled: true
             authorization-uri: https://iam.example.com/oauth2/authorize
             token-uri: https://iam.example.com/oauth2/token
             scopes: [profile]
@@ -239,6 +249,7 @@ macula:
           oauth:
             client-id: orders-web
             client-secret: ${BFF_ORDERS_CLIENT_SECRET}
+            # pkce-enabled: false  # 仅 orders 对接不支持 PKCE 的旧服务时取消注释
             authorization-uri: https://iam.example.com/oauth2/authorize
             token-uri: https://iam.example.com/oauth2/token
             scopes: [profile]
@@ -253,16 +264,106 @@ macula:
 | `oauth.authorization-uri` | IAM 授权地址，由浏览器访问 |
 | `oauth.token-uri` | IAM 换票和刷新地址，由网关访问 |
 | `oauth.client-id` / `oauth.client-secret` | IAM 为该站点登记的机密客户端凭据，配置在网关端 |
+| `oauth.pkce-enabled` | 默认 `true`，使用 S256。单入口配置 `macula.gateway.bff.oauth.pkce-enabled`，多入口用 `macula.gateway.bff.clients.<name>.oauth.pkce-enabled` 分别设置 |
 | `oauth.scopes` | 填写 IAM 为该客户端授权的 Scope，例如 `profile`。省略 `openid` |
 | `idle-timeout` / `absolute-timeout` | 空闲时限默认 30 分钟，绝对时限默认 8 小时。空闲时限必须为正，绝对时限须大于等于空闲时限，且最长 7 天。对所有登记生效 |
 
 自建网关在应用 POM 引入 `org.springframework.security:spring-security-oauth2-client`，版本由 Macula Boot 管理。按基础网关示例配置 `spring.security.oauth2.resourceserver.opaquetoken`，用于 IAM 内省。这里使用资源服务器登记的内省凭据。上方 `bff.oauth` 则使用各 SPA 的授权码客户端凭据。
 
+#### 兼容不支持 PKCE 的 OAuth 服务
+
+只有对接不支持 PKCE 的旧服务时，才将该客户端的 `pkce-enabled` 设为 `false`。例如，多入口示例中只取消 `orders` 下的注释，`admin` 仍使用 S256。前端登录、回调和 API 调用方式保持不变。
+
+| 环节 | 默认开启 | 显式关闭 |
+| --- | --- | --- |
+| 浏览器跳转到授权端点 | 携带 `code_challenge` 和 `code_challenge_method=S256` | 省略这两个参数 |
+| 网关向 Token 端点换码 | 提交 `code_verifier` | 省略该参数，仍用 `client_secret_basic` 认证 |
+
+即使关闭 PKCE，也必须配置客户端密钥。网关始终校验登录 Cookie 和一次性 `state`，换码失败不会自动关闭 PKCE。关闭后，授权服务器无法通过 PKCE 校验授权码与本次登录的绑定关系，存在授权码注入风险。旧服务支持 S256 后应恢复默认值。
+
+先升级所有网关副本，再统一切换指定客户端的开关。登录和回调使用不同模式会返回 401，用户需重新登录。已建立的会话不受影响。回退到固定使用 PKCE 的版本前，先恢复默认值并等待 5 分钟，让未完成的登录事务过期。
+
 #### 同源部署与本地联调
 
-- 用同一个 HTTPS Origin 提供 SPA 页面和 API。入口代理将 `/bff/**`、现有业务路径，以及启用接口保护时的 `GET /gateway/protect/key`、`GET /gateway/protect/urls` 转发到同一套 Gateway。保留请求路径和公开 `Host`（含非默认端口），清理客户端传入的转发头。网关按 `Host` 选择登记，`/bff/**` 由 Starter 处理。原有业务路由继续使用自己的路径谓词和过滤器。
-- 各 Gateway 副本使用一致的 BFF 登记与共享网关 Redis。Redis 保存登录事务和会话。会话按公开 Origin 与 OAuth Client ID 隔离。需要浏览器主机级 Cookie 隔离时，各 SPA 使用不同主机名。
-- Vite 联调时，SPA 使用相对路径，代理覆盖与生产相同的前缀，并设置 `changeOrigin: false` 保留公开 Host。代理规则优先于 SPA 的静态页面回退规则。本机 HTTP 联调用回环 Origin 和回环 IAM 授权地址，在 IAM 登记相同回调，例如 `http://127.0.0.1:5173/bff/oauth2/callback`。若网关在本地 Compose 中通过内部 HTTP 访问 IAM Token 端点，用 `macula.gateway.bff.local-http-token-host` 指定该内部服务名，并使 `token-uri` 使用同一主机。生产入口使用 HTTPS。
+SPA 部署在 `https://app.example.com` 时，页面里的 `fetch('/api/orders')` 请求的是 `https://app.example.com/api/orders`。将前端域名解析到入口代理，由代理按路径选择静态文件或内网 Gateway。SPA 无需配置网关域名或为这些 API 开启跨域访问。生产环境用 [Nginx](#生产环境用-nginx-转发)，本地开发用 [Vite](#本地开发用-vite-转发)。
+
+| 浏览器访问的路径 | 前端域名的转发规则 |
+| --- | --- |
+| `/`、`/assets/*` | 从 SPA 发布目录读取文件。刷新 `/orders/42` 等前端路由时回退到 `index.html` |
+| `/bff/**` | 登录、OAuth 回调、会话查询和登出原样转发给 Gateway 的 BFF 端点，无需为它们配置业务路由 |
+| `/api/orders` | 原样转发给 Gateway。按[网关基础配置](#网关-applicationyml)的 `Path=/api/**` 匹配，由 `StripPrefix=1` 去掉 `/api`，业务服务收到 `/orders` |
+| 接口保护端点 | 启用接口保护时，将 `GET /gateway/protect/key` 和 `GET /gateway/protect/urls` 这两个元数据请求转给同一套 Gateway |
+
+##### 生产环境用 Nginx 转发
+
+以下配置放在 Nginx 的 `http` 块中。示例由 Nginx 直接终止 HTTPS，按实际环境替换域名、证书、SPA 打包目录和网关内网地址。入口只接受已登记的前端域名。
+
+```nginx
+# 访问日志省略查询串，避免记录回调中的 code 和 state
+log_format spa '$remote_addr "$request_method $uri" $status';
+
+server {
+    listen 443 ssl;
+    server_name app.example.com;
+    if ($host != app.example.com) { return 421; }
+    ssl_certificate     /etc/nginx/tls/app.example.com.crt;
+    ssl_certificate_key /etc/nginx/tls/app.example.com.key;
+    root /srv/app/dist;
+    access_log /var/log/nginx/spa.access.log spa;
+
+    # 保留浏览器访问的公开 Host，包括非默认端口
+    proxy_set_header Host $http_host;
+    proxy_set_header Forwarded "";
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Host $http_host;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header X-Forwarded-Port $server_port;
+    proxy_set_header X-Forwarded-Prefix "";
+
+    location ^~ /bff/ { proxy_pass http://application-gateway:8080; }
+    location ^~ /api/ { proxy_pass http://application-gateway:8080; }
+
+    # 启用接口保护时保留以下两条
+    location = /gateway/protect/key  { proxy_pass http://application-gateway:8080; }
+    location = /gateway/protect/urls { proxy_pass http://application-gateway:8080; }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
+```
+
+- 为了**保留路径和查询参数**，示例中的 `proxy_pass` 只写上游地址，末尾不加 `/`。业务入口若为 `/system/**`，就代理 `/system/`，前端也请求 `/system/...`。只有页面可以回退到 `index.html`。
+- **将 IAM 回调登记在前端域名下**，例如 `https://app.example.com/bff/oauth2/callback`。浏览器将 `code` 和 `state` 带回前端域名，Nginx 转给 Gateway，再把 `Set-Cookie` 和 `Location` 返回浏览器。保留请求中的 `Origin`、`Cookie` 和 `X-BFF-CSRF`，不要把浏览器重定向到网关内网地址。
+- 多入口部署时，**为每个前端域名分别配置静态目录和相同的代理规则**。Gateway 按公开 `Host` 选择对应的 `clients.<name>`。各网关副本使用相同登记和共享 Redis，登录事务与会话按公开 Origin 和 OAuth Client ID 隔离。需要浏览器隔离 Cookie 时使用不同主机名。
+- **在最外层代理校验公开域名**，清理客户端传入的 `Forwarded` 和 `X-Forwarded-*`。如果 HTTPS 在 CLB 终止，由受信入口重建并传递公开协议、主机、端口和客户端地址，避免内层 Nginx 用内网连接信息覆盖它们。
+
+##### 本地开发用 Vite 转发
+
+将以下规则合并到 `vite.config.ts`。用 `http://127.0.0.1:5173` 打开 SPA，网关的 `origin` 填相同地址，IAM 登记 `http://127.0.0.1:5173/bff/oauth2/callback`。前端继续使用生产环境的相对路径。
+
+```typescript
+import { defineConfig } from 'vite'
+
+const gateway = { target: 'http://127.0.0.1:8080', changeOrigin: false }
+
+export default defineConfig({
+  server: {
+    host: '127.0.0.1',
+    port: 5173,
+    strictPort: true,
+    proxy: {
+      '/bff/': gateway,
+      '/api/': gateway,
+      '^/gateway/protect/(key|urls)([?]|$)': gateway, // 启用接口保护时
+    },
+  },
+})
+```
+
+`changeOrigin: false` 让 Gateway 收到 `Host: 127.0.0.1:5173`。保持浏览器地址、`origin`、回调地址的主机名一致，避免混用 `localhost` 和 `127.0.0.1`。本地 HTTP 的 SPA 和 IAM 授权地址使用回环地址。若网关在 Compose 内通过 HTTP 访问 IAM Token 端点，用 `macula.gateway.bff.local-http-token-host` 指定该内部服务名，并使 `token-uri` 使用同一主机。
+
+**验证转发**时，在浏览器的网络面板检查 `GET /bff/session`。未登录时应返回 401，登录后应返回包含 `user` 和 `csrf` 的 JSON。收到 `200 text/html` 时检查是否命中了 SPA 回退规则，收到 404 时检查转发路径、公开 `Host` 和 BFF 登记。再按[前端接入示例](#前端接入示例)验证业务读写。
 
 ## 核心功能
 
@@ -270,13 +371,13 @@ macula:
 
 一套 Gateway 可同时服务多个 SPA 和直接携带 Bearer Token 的客户端。已有 HTTP 路由复用同一套业务路径、URL 授权和内部 JWT 转接。浏览器带同源 Cookie，网关从服务端会话读取并按需续期 OAuth Token。直接接入的客户端仍可在请求头发送 Bearer Token。两条用户链路通过授权后，网关都向下游发送自己签发的内部 JWT。WebSocket 和本地管理端点各自使用独立入口。
 
-入口登记与代理规则见 [SPA BFF 网关配置](#spa-bff-applicationyml)。未登记的 Host 访问 BFF 专用端点时返回 404。切换单入口至多入口，或变更登记名、Origin、Client 后，用户应重新登录。
+先[登记 SPA 入口](#spa-bff-applicationyml)，再[配置前端域名转发](#同源部署与本地联调)。未登记的 Host 访问 BFF 专用端点时返回 404。切换单入口至多入口，或变更登记名、Origin、Client 后，用户应重新登录。
 
 #### 登录、会话与业务请求时序
 
 {{< process-diagram name="gateway-spa-bff-sequence" title="SPA 经 Gateway BFF 登录、建立会话并调用业务 API 的时序" >}}
 
-网关发起授权码流程并管理 state 与 PKCE。IAM 将授权码回调到网关，由网关换票、把 OAuth Token 保存在会话中，再设置 HttpOnly Cookie 并跳回 SPA 的 Origin 根路径。浏览器后续携带会话 Cookie。Gateway 从会话取出 Access Token，必要时使用 Refresh Token 续期，再执行资源服务器认证与路由授权。成功转发时，下游接收网关签发的内部 JWT，Cookie 和 CSRF 头留在网关入口。
+图中展示默认开启 PKCE 的流程。[兼容旧 OAuth 服务](#兼容不支持-pkce-的-oauth-服务)时省略 PKCE 参数，网关仍管理并校验 `state`。IAM 将授权码回调到网关，由网关换票、把 OAuth Token 保存在会话中，再设置 HttpOnly Cookie 并跳回 SPA 的 Origin 根路径。浏览器后续携带会话 Cookie。Gateway 从会话取出 Access Token，必要时使用 Refresh Token 续期，再执行资源服务器认证与路由授权。成功转发时，下游接收网关签发的内部 JWT，Cookie 和 CSRF 头留在网关入口。
 
 #### 前端接入示例
 
